@@ -1,6 +1,6 @@
 # Mi sitio personal
 
-Este soy yo en mi vida universitaria, proximamente profesional.
+Estudiante de sexto semestre de Ingeniería en Computación en la ESPOL con sólida base en fundamentos de ciencias de la computación. Apasionado por el desarrollo de software y la resolución de problemas lógicos. Cuento con experiencia práctica académica en el ciclo completo de desarrollo, desde la planificacion hasta el despliegue de una aplicacion web ademas cuento con experiencia backend profesional en entornos de produccion con docker. Bilingüe (Español/Inglés) y con capacidad para trabajar en equipos utilizando control de versiones con metodologias agiles principalmente SCRUM. Busco una oportunidad de pasantía para aplicar mis conocimientos y seguir creciendo profesionalmente.
 
 ## Contenido 
 * [Información personal](#información-personal)
@@ -10,23 +10,22 @@ Este soy yo en mi vida universitaria, proximamente profesional.
   
 ## Información personal
 * Nombre: Angel Moises Zambrano Goodman
-* Ocupación: Estudiante de Ciencias de la Computacion en la Escuela superior Politecnica del Litoral ESPOL 🐢
+* Ocupación: Estudiante de Ciencias de la Computacion | Ayudante del laboratorio de Economia Experimental en la ESPOL 🐢
 * Linkedin: [Angel Zambrano](https://www.linkedin.com/in/anzagood/)
 
 ## Proyectos
-* [Base de datos de una urbanizacion para control de entrada](https://github.com/Sambek99/BaseDeDatos): Este proyecto utilizo MySQL con lenguaje SQL y se crearon PROCEDURES con ayuda de python y las siguientes librerias "pymysql python-dotenv tabulate colorama qrcode pillow" el objetivo principal del mismo es tener registros de las personas que entran y salen con sus cedulas y si entran en vehiculo sus placas vehiculares ademas gestionar tambien las entradas automatizadas para los residentes al dia con sus alicuotas.
-* [App de cine](https://github.com/anzagood1/Proyecto-Segundo-Parcial-POO): Esta app fue principalmente para demostrar conocimientos de Programacion Orientada a Objetos como polimorfismo, herencia y encapsulatimiento se hizo uso de Java y cuenta con interfaz grafica diseñada para dispositivos android desde Android Studio.
-* [Gestionador de espacios en la ESPOL](https://github.com/anzagood1/POO4_1P_ZAMBRANO_LLAMUCA_VILLACIS.): Este proyecto demuestra conocimientos de programacion orientada a objetos es una app de consola que cuenta con tres perfiles, Administrador, Estudiante y Profesor esto para reservar espacios como aulas, auditorios, etc. 
+* [Aplicacion de Repaso academico con IA](https://github.com/anzagood1/mobile): Esta es una aplicación móvil diseñada para repasar y reforzar conocimientos sobre temas vistos en clase. Permite a los estudiantes revisar conceptos, practicar ejercicios y consolidar su aprendizaje de manera interactiva y accesible desde cualquier dispositivo móvil.
+* [Gestor de eventos](https://github.com/anzagood1/Gestor-de-Eventos): Aplicación full‑stack para gestionar eventos con registro de usuarios.
+* [Dashboard del Clima con IA](https://github.com/anzagood1/Dashboard): Este proyecto es un Dashboard de Clima interactivo desarrollado con React, TypeScript y Vite. Proporciona información meteorológica en tiempo real, visualizaciones gráficas y un asistente inteligente impulsado por Cohere AI para ofrecer recomendaciones para el clima actual de la ciudad escogida. 
 
 ## Intereses
-* Desarrollo de Aplicacion Multiplataforma 📱
-* Android Nativo 🤖
-* Aprendizaje continuo 📚
-* Desarrollo Personal 🌱
+* Backend ⚙️
+* Ciberseguridad 🛡️
+* Cloud ☁️
 
 ## Tecnologias 
-* Java
-* C 
+* Java, React, 
+* C#, .NET  
 * SQL
 * Python
-* Librerias Python: Pandas, Numpy y matploblib
+* Docker, Git
