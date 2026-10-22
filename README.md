@@ -1,6 +1,6 @@
 # Mi sitio personal
 
-Estudiante de sexto semestre de Ingeniería en Computación en la ESPOL con sólida base en fundamentos de ciencias de la computación. Apasionado por el desarrollo de software y la resolución de problemas lógicos. Cuento con experiencia práctica académica en el ciclo completo de desarrollo, desde la planificacion hasta el despliegue de una aplicacion web ademas cuento con experiencia backend profesional en entornos de produccion con docker. Bilingüe (Español/Inglés) y con capacidad para trabajar en equipos utilizando control de versiones con metodologias agiles principalmente SCRUM. Busco una oportunidad de pasantía para aplicar mis conocimientos y seguir creciendo profesionalmente.
+Estudiante de septimo semestre de Ingeniería en Computación en la ESPOL con sólida base en fundamentos de ciencias de la computación. Apasionado por el desarrollo de software y la resolución de problemas lógicos. Cuento con experiencia práctica académica en desarrollo. Bilingüe (Español/Inglés) y con capacidad para trabajar en equipos utilizando control de versiones con metodologias agiles principalmente SCRUM. Busco una oportunidad de pasantía para aplicar mis conocimientos y seguir creciendo profesionalmente.
 
 ## Contenido 
 * [Información personal](#información-personal)
@@ -10,7 +10,7 @@ Estudiante de sexto semestre de Ingeniería en Computación en la ESPOL con sól
   
 ## Información personal
 * Nombre: Angel Moises Zambrano Goodman
-* Ocupación: Estudiante de Ciencias de la Computacion | Ayudante del laboratorio de Economia Experimental en la ESPOL 🐢
+* Ocupación: Estudiante de Ciencias de la Computacion 
 * Linkedin: [Angel Zambrano](https://www.linkedin.com/in/anzagood/)
 
 ## Proyectos
