@@ -15,17 +15,17 @@ Estudiante de septimo semestre de Ingeniería en Computación en la ESPOL con s�
 
 ## Proyectos
 * [Aplicacion de Repaso academico con IA](https://github.com/anzagood1/mobile): Esta es una aplicación móvil diseñada para repasar y reforzar conocimientos sobre temas vistos en clase. Permite a los estudiantes revisar conceptos, practicar ejercicios y consolidar su aprendizaje de manera interactiva y accesible desde cualquier dispositivo móvil.
-* [Gestor de eventos](https://github.com/anzagood1/Gestor-de-Eventos): Aplicación full‑stack para gestionar eventos con registro de usuarios.
+* [Distribonilla](https://github.com/anzagood1/Distribonilla): Aplicación full‑stack para gestionar inventario y facturacion de una distribuidora con CI/CD.
 * [Dashboard del Clima con IA](https://github.com/anzagood1/Dashboard): Este proyecto es un Dashboard de Clima interactivo desarrollado con React, TypeScript y Vite. Proporciona información meteorológica en tiempo real, visualizaciones gráficas y un asistente inteligente impulsado por Cohere AI para ofrecer recomendaciones para el clima actual de la ciudad escogida. 
 
 ## Intereses
 * Backend ⚙️
-* Ciberseguridad 🛡️
+* IA
 * Cloud ☁️
 
 ## Tecnologias 
-* Java, React, 
+* Java, React, Django
 * C#, .NET  
 * SQL
-* Python
+* Python: FastAPI, numpy.
 * Docker, Git
